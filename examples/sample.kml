@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Ejemplo KML</name>
+    <description>Documento de ejemplo con Schema, Folder, Placemark y LineString</description>
+    <Schema name="TrailHeadType" id="TrailHeadTypeId">
+      <SimpleField type="string" name="TrailHeadName">
+        <displayName>Nombre del sendero</displayName>
+      </SimpleField>
+      <SimpleField type="double" name="TrailLength">
+        <displayName>Longitud (km)</displayName>
+      </SimpleField>
+    </Schema>
+    <Folder>
+      <name>Carpeta de puntos</name>
+      <Placemark>
+        <name>Torre Eiffel</name>
+        <description>París, Francia</description>
+        <Point>
+          <coordinates>2.294785,48.858093,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Estatua de la Libertad</name>
+        <Point>
+          <coordinates>-74.0445,40.6892,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Placemark>
+      <name>Ruta ejemplo</name>
+      <description>LineString de ejemplo</description>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          -99.15,19.40,0
+          -99.14,19.41,0
+          -99.13,19.42,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

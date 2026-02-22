@@ -1,0 +1,25 @@
+{
+  "name": "kml-editor",
+  "version": "1.0.0",
+  "description": "KML and KMZ parser for Node.js with support for Schema, Folder, Placemark and LineString",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx examples/usage.ts",
+    "example": "tsx examples/usage.ts"
+  },
+  "keywords": ["kml", "kmz", "parser", "geographic", "gis"],
+  "license": "MIT",
+  "dependencies": {
+    "fast-xml-parser": "^4.3.2",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  }
+}

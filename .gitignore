@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.tmp
+.temp
+tmp/
+temp/
+
+# Coverage and test
+coverage/
+.nyc_output/
+
+# Generated example outputs (large files)
+examples/out.kml
+examples/out.kmz
